@@ -1,0 +1,20 @@
+{
+  "case_id": "RE-001",
+  "sample_label": "protector-flat-v3.2-lab",
+  "hashes": {
+    "sha256_packed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256_unpacked": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "note": "Replace hashes with your lab sample — zeros are placeholders",
+  "mutexes": ["Global\\\\{REDACTED-GUID}"],
+  "pipes": ["\\\\.\\pipe\\{REDACTED}"],
+  "imports_of_interest": [
+    "ntdll!NtMapViewOfSection",
+    "ntdll!NtProtectVirtualMemory",
+    "kernel32!VirtualAlloc"
+  ],
+  "sections": {
+    "packed_entropy": 7.82,
+    "flat_blocks": 847
+  }
+}

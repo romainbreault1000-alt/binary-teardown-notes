@@ -1,0 +1,7 @@
+{
+  "case_id": "RE-002",
+  "hashes": { "sha256_loader": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+  "techniques": ["manual_map", "api_hashing", "syscall_stub"],
+  "api_hash_algorithm": "ROR13 variant (lab label)",
+  "offsets": { "syscall_stub_rva": "0x4A20" }
+}
